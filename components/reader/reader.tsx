@@ -124,7 +124,7 @@ export function Reader({ bookId }: { bookId: string }) {
       setBookmarks(await listBookmarks(bookId));
       setSource(opened);
       setStatus("ready");
-      document.title = `${record.title} · readr`;
+      document.title = `${record.title} · Candil`;
       void markOpened(bookId);
     })();
     return () => {

@@ -16,11 +16,11 @@ export function generateImageMetadata() {
   }));
 }
 
-/** App icons, generated at build: a serif "r" on warm paper. */
+/** App icons, generated at build: a small candil flame on warm paper. */
 export default async function Icon({ id }: { id: Promise<string> }) {
   const { size, maskable } = ICONS[(await id) as IconId] ?? ICONS["512"];
-  // Maskable icons keep the glyph inside Android's 80% safe zone.
-  const glyph = Math.round(size * (maskable ? 0.5 : 0.62));
+  // The flame stays small (45% of the icon height), which also keeps it inside Android's maskable safe zone.
+  const height = Math.round(size * 0.45);
   return new ImageResponse(
     (
       <div
@@ -30,16 +30,14 @@ export default async function Icon({ id }: { id: Promise<string> }) {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#2a2520",
+          background: "#f5ecd7",
           borderRadius: maskable ? 0 : size * 0.22,
-          color: "#f5ecd7",
-          fontSize: glyph,
-          fontFamily: "Georgia, serif",
-          fontStyle: "italic",
-          paddingBottom: size * 0.06,
         }}
       >
-        r
+        <svg width={Math.round((height * 52) / 82)} height={height} viewBox="34 16 52 82">
+          <path d="M60 16 C78 40 86 56 86 70 C86 86 74 98 60 98 C46 98 34 86 34 70 C34 56 42 40 60 16 Z" fill="#8a5a2b" />
+          <path d="M60 50 C68 62 72 70 72 77 C72 85 66 90 60 90 C54 90 48 85 48 77 C48 70 52 62 60 50 Z" fill="#d2a56f" />
+        </svg>
       </div>
     ),
     { width: size, height: size },

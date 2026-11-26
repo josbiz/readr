@@ -1,6 +1,6 @@
 /** Source dictionary. Every other locale must provide exactly these keys. */
 export const en = {
-  "app.name": "readr",
+  "app.name": "Candil",
   "common.cancel": "Cancel",
   "common.close": "Close",
   "common.remove": "Remove",

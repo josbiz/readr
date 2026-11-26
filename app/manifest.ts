@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "readr",
-    short_name: "readr",
+    name: "Candil",
+    short_name: "Candil",
     description: "A calm reader for your PDF and EPUB books, stored on your device.",
     start_url: "/",
     scope: "/",

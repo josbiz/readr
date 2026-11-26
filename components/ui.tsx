@@ -8,7 +8,7 @@ import { useSettings } from "@/lib/use-settings";
 export function Splash({ label }: { label?: string }) {
   return (
     <div className="flex min-h-dvh items-center justify-center bg-bg text-muted" role="status">
-      <span className="font-serif text-lg tracking-wide">{label ?? "readr"}</span>
+      <span className="font-serif text-lg tracking-wide">{label ?? "Candil"}</span>
     </div>
   );
 }

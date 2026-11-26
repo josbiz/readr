@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Candil
+
+A calm reader for your PDF and EPUB books, stored on your device. Built with [Next.js](https://nextjs.org).
 
 ## Getting Started
 

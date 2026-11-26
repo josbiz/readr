@@ -150,7 +150,7 @@ export function Library() {
     <div className="mx-auto flex min-h-dvh max-w-6xl flex-col px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-16 sm:px-8">
       <header className="flex items-center gap-2 py-4 sm:py-6">
         <h1 className="flex-1 font-serif text-3xl tracking-tight text-ink sm:text-4xl">
-          readr <span className="sr-only">— {t("library.title")}</span>
+          Candil <span className="sr-only">— {t("library.title")}</span>
         </h1>
         <IconButton label={t("settings.title")} onClick={() => settingsDialog.current?.showModal()}>
           <SettingsIcon />

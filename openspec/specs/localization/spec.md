@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Localization makes all of readr's own interface text available in English, Spanish, French, Portuguese, German and Italian, so users read the app in their language while book content stays as published.
+Localization makes all of Candil's own interface text available in English, Spanish, French, Portuguese, German and Italian, so users read the app in their language while book content stays as published.
 
 ## Requirements
 

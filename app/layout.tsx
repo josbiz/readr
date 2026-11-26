@@ -16,10 +16,10 @@ const literata = Literata({
 });
 
 export const metadata: Metadata = {
-  title: "readr",
+  title: "Candil",
   description: "A calm reader for your PDF and EPUB books, stored on your device.",
-  applicationName: "readr",
-  appleWebApp: { title: "readr", capable: true },
+  applicationName: "Candil",
+  appleWebApp: { title: "Candil", capable: true },
 };
 
 export const viewport: Viewport = {

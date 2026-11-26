@@ -1,7 +1,7 @@
 import type { Messages } from "./en";
 
 export const pt: Messages = {
-  "app.name": "readr",
+  "app.name": "Candil",
   "common.cancel": "Cancelar",
   "common.close": "Fechar",
   "common.remove": "Remover",

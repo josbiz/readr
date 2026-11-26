@@ -1,7 +1,7 @@
 import type { Messages } from "./en";
 
 export const de: Messages = {
-  "app.name": "readr",
+  "app.name": "Candil",
   "common.cancel": "Abbrechen",
   "common.close": "Schließen",
   "common.remove": "Entfernen",
